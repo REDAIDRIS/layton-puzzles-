@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valor's To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📝 Valor's To-Do List</h1>
+  </header>
+
+  <main>
+    <div class="todo-container">
+      <div class="input-group">
+        <input type="text" id="task-input" placeholder="Add a new task...">
+        <select id="priority-select">
+          <option value="normal">Normal</option>
+          <option value="important">Important</option>
+          <option value="urgent">Urgent</option>
+        </select>
+        <button id="add-task-btn">Add Task</button>
+      </div>
+      <ul id="task-list">
+        <!-- Tasks will appear here -->
+      </ul>
+    </div>
+  </main>
+
+  <script src="todo.js"></script>
+</body>
+</html>
